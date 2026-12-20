@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K SVG 文档头与路径指令解析器，校验 <svg> 与 </svg> 闭合、viewBox 合法正尺寸并统计 M/L/C/Z 指令数。",
+  "domain": "SVG 闭合、viewBox 宽高与路径指令序列共 24 组 SVG 解析验证。",
+  "mutant": [
+    "    if vw <= 0 || vh <= 0 {",
+    "    if vw < 0 || vh < 0 {"
+  ]
+}
