@@ -11,5 +11,11 @@ fn main() {
 
     let e2 = vector_svg::parse_svg("<svg>", 10, 10);
     assert(!e2.ok && e2.rc == 1);
+    assert(vector_svg::svg_diagnostic(0) == "ok");
+    assert(vector_svg::svg_diagnostic(1) == "malformed_svg_envelope");
+    assert(vector_svg::svg_diagnostic(2) == "invalid_viewbox");
+    assert(vector_svg::svg_diagnostic(99) == "unknown_error");
+    let cov_nf = vector_svg::parse_svg("<svg>no_closing_tag_here", 10, 10);
+    assert(!cov_nf.ok && cov_nf.rc == 1);
     print("E2E OK");
 }
