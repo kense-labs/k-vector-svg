@@ -1,6 +1,6 @@
 # k-vector-svg
 
-K1442 · 可缩放图形读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1442 · 可缩放图形读取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K SVG 文档头与路径指令解析器，校验 <svg> 与 </svg> 闭合、viewBox 合法正尺寸并统计 M/L/C/Z 指令数。
 
@@ -11,7 +11,7 @@ K1442 · 可缩放图形读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vector_svg;`：
 
 ```sh
-k add kense-labs/k-vector-svg --version "^0.1.0"
+k add kense-labs/k-vector-svg --version "^0.1.1"
 k lock
 k audit
 ```
