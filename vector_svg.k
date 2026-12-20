@@ -1,7 +1,7 @@
 namespace vector_svg;
 
 import std;
-import .internal.core;
+import .internal.vector_svg_core;
 
 struct SvgSummary {
     ok:        bool = false,
@@ -19,14 +19,14 @@ fn svg_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn parse_svg(doc: const u8[:], vw: i64, vh: i64) -> SvgSummary {
-    let s1 = core::find_sub(doc, "<svg");
-    let s2 = core::find_sub(doc, "</svg>");
+    let s1 = vector_svg_core::find_sub(doc, "<svg");
+    let s2 = vector_svg_core::find_sub(doc, "</svg>");
     if s1 < 0 || s2 <= s1 {
         return SvgSummary { ok: false, rc: 1, .. };
     }
     if vw <= 0 || vh <= 0 {
         return SvgSummary { ok: false, rc: 2, .. };
     }
-    let cmds = core::count_path_cmds(doc);
+    let cmds = vector_svg_core::count_path_cmds(doc);
     return SvgSummary { ok: true, rc: 0, view_w: vw, view_h: vh, cmd_count: cmds };
 }

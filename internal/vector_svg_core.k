@@ -1,4 +1,4 @@
-namespace core;
+namespace vector_svg_core;
 
 import std;
 
