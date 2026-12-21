@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `aaccc7476f9bad317ebb27409bc44ae17891d910`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `6a64ca980e983b7af4780ee2317f3e20da916be5`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为纯 K SVG 文档头与路径指令解析器，校验 <svg> 与 </svg> 闭合、viewBox 合法正尺寸并统计 M/L/C/Z 指令数。
 - [独立判据及枚举](model.k) 生成 12 个观察值，期望为真的有 1 个，为假的有 11 个。
 - 输入边界为SVG 闭合、viewBox 宽高与路径指令序列共 24 组 SVG 解析验证。
