@@ -11,14 +11,14 @@ struct SvgSummary {
     cmd_count: i64  = 0,
 }
 
-fn svg_diagnostic(rc: i64) -> const u8[:] {
+inline fn svg_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "malformed_svg_envelope"; }
     if rc == 2 { return "invalid_viewbox"; }
     return "unknown_error";
 }
 
-fn parse_svg(doc: const u8[:], vw: i64, vh: i64) -> SvgSummary {
+inline fn parse_svg(doc: const u8[:], vw: i64, vh: i64) -> SvgSummary {
     let s1 = vector_svg_core::find_sub(doc, "<svg");
     let s2 = vector_svg_core::find_sub(doc, "</svg>");
     if s1 < 0 || s2 <= s1 {
